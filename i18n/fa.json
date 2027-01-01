@@ -3,6 +3,7 @@
 		"authors": [
 			"Beginneruser",
 			"FarsiNevis",
+			"LProfo",
 			"Reza1615"
 		]
 	},
@@ -18,5 +19,6 @@
 	"sitesettings-closedediting": "بسته‌شده",
 	"sitesettings-updated": "تنظیمات وبگاه، روزآمد شد.",
 	"sitesettings-appearanceupdated": "تنظیمات ظاهر وبگاه، روزآمد شد.",
-	"sitesettings-sitelogo": "نامواره"
+	"sitesettings-sitelogo": "نامواره",
+	"sitesettings-currentlogo": "لوگوی کنونی:"
 }
